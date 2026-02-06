@@ -1,0 +1,1 @@
+useReducer thường dùng để quản lý state phức tạp. Nó hoạt động theo mô hình: state + action → state mới, state được cập nhật thông qua dispatch(action). Phù hợp khi có nhiều hành động và logic xử lý rõ ràng.

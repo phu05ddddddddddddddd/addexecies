@@ -1,0 +1,1 @@
+Dùng để ghi nhớ function Tránh tạo lại function mỗi lần render Thường dùng khi truyền function xuống component con
